@@ -71,3 +71,5 @@ precmd() { vcs_info }
 # Substitute the prompt.
 setopt PROMPT_SUBST
 PROMPT='${vcs_info_msg_0_}%# '
+
+source /home/mboto/.config/broot/launcher/bash/br
