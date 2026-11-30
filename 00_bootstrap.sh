@@ -42,6 +42,11 @@ sudo dnf install libxcb make automake gcc gcc-c++ kernel-devel -y
 # Install broot via cargo, with clipboard features.
 cargo install --locked --features clipboard broot 
 
+# =========================================================
+# ASDF
+# =========================================================
+git clone https://github.com/asdf-vm/asdf.git "$HOME"/.asdf --branch v0.14.1
+
 # Change default shell to zsh.
 sudo chsh -s $(which zsh) $(whoami)
 

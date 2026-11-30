@@ -58,6 +58,7 @@ autoload -Uz runpy pytrack
 . "$HOME/.local/share/../bin/env"
 
 source "$HOME/.config/broot/launcher/bash/br"
+source "$HOME/.asdf/asdf.sh"
 
 # Load the Version Control System into the prompt.
 autoload -Uz vcs_info
