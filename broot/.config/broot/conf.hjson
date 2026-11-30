@@ -286,7 +286,7 @@ imports: [
     # is dark (or when this couldn't be determined)
     {
         luma: dark
-        file: skins/solarized-dark.hjson
+        file: skins/dark-gruvbox.hjson
     }
 
     # This skin is imported when your terminal is light
