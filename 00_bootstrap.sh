@@ -46,7 +46,9 @@ cargo install --locked --features clipboard broot
 # ASDF
 # =========================================================
 git clone https://github.com/asdf-vm/asdf.git "$HOME"/.asdf --branch v0.14.1
-
+# Add erlang plugin.
+asdf plugin add erlang https://github.com/asdf-vm/asdf-erlang.git
+ 
 # Change default shell to zsh.
 sudo chsh -s $(which zsh) $(whoami)
 
