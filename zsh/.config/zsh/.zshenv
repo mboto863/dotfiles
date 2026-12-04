@@ -16,6 +16,13 @@ export EDITOR="hx"
 export NOTES_DIR="$HOME/notes"
 
 # =========================================================
+# Agent
+# =========================================================
+export OLLAMA_KEEP_ALIVE=2m        # unload models when idle.
+export OLLAMA_MAX_LOADED_MODELS=1
+export OLLAMA_CONTEXT_LENGTH=4096  # small context saves RAM
+
+# =========================================================
 # PySpark
 # =========================================================
 
