@@ -48,15 +48,14 @@ cargo install --locked --features clipboard broot
 git clone https://github.com/asdf-vm/asdf.git "$HOME"/.asdf --branch v0.14.1
 # Add erlang plugin.
 asdf plugin add erlang https://github.com/asdf-vm/asdf-erlang.git
+# Add rebar
+asdf plugin add rebar https://github.com/Stratus3D/asdf-rebar.git
 
 # =========================================================
 # Ollama
 # =========================================================
 curl --fsSL https://ollama.com/install.sh | sh
  
-# Add rebar
-asdf plugin add rebar https://github.com/Stratus3D/asdf-rebar.git
-
 # Change default shell to zsh.
 sudo chsh -s $(which zsh) $(whoami)
 

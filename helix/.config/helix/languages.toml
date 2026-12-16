@@ -26,3 +26,4 @@ args = ["server"]
 name = "erlang"
 language-servers = [ "elp" ]
 auto-format = true
+formatter = { command = "erlfmt", args = ["-"] }
