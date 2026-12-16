@@ -53,9 +53,10 @@ asdf plugin add erlang https://github.com/asdf-vm/asdf-erlang.git
 # Ollama
 # =========================================================
 curl --fsSL https://ollama.com/install.sh | sh
-# Add agent (appropriate for 8 GB of RAM).
-ollama pull qwen2.5-coder:3b
  
+# Add rebar
+asdf plugin add rebar https://github.com/Stratus3D/asdf-rebar.git
+
 # Change default shell to zsh.
 sudo chsh -s $(which zsh) $(whoami)
 

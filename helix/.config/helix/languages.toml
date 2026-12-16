@@ -17,3 +17,12 @@ args = ["format", "-"]
 [[language]]
 name = "sql"
 language-servers = ["sqls"]
+
+[language-server.elp]
+command = "elp"
+args = ["server"]
+
+[[language]]
+name = "erlang"
+language-servers = [ "elp" ]
+auto-format = true
