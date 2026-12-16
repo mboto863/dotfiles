@@ -15,8 +15,8 @@ export PATH="$HOME/.local/bin:$PATH"
 export EDITOR="hx"
 export NOTES_DIR="$HOME/notes"
 
-# ----------------- asdf ----------------------------------
-export ASDF_TOOL_VERSIONS_FILENAME=".config/asdf/tool-versions"
+# ----------------- asdf (version 0.15 and older) ----------
+export ASDF_DEFAULT_TOOL_VERSIONS_FILENAME=".config/asdf/tool-versions"
 # =========================================================
 # Agent
 # =========================================================
